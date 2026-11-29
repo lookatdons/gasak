@@ -1,8 +1,3 @@
-atOptions = {
-		'key' : '700de92f7f90472d84fee88c3cc23640',
-		'format' : 'iframe',
-		'height' : 250,
-		'width' : 300,
-		'params' : {}
-	};
-	document.write('<scr' + 'ipt type="text/javascript" src="https://grop.net/22/700de92f7f90472d84fee88c3cc23640"></scr' + 'ipt>');
+<script async type="application/javascript" src="https://a.magsrv.com/ad-provider.js"></script>
+<ins class="eas6a97888e2" data-zoneid="6110472"></ins>
+<script>(AdProvider = window.AdProvider || []).push({"serve": {}});</script>
