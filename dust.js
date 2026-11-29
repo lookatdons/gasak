@@ -1,8 +1,3 @@
-atOptions = {
-		'key' : '9863b4c354792dae4b7dce4185ea87af',
-		'format' : 'iframe',
-		'height' : 250,
-		'width' : 300,
-		'params' : {}
-	};
-	document.write('<scr' + 'ipt type="text/javascript" src="https://bauval.org/22/9863b4c354792dae4b7dce4185ea87af"></scr' + 'ipt>');
+<script async type="application/javascript" src="https://a.magsrv.com/ad-provider.js"></script>
+<ins class="eas6a97888e2" data-zoneid="6110472"></ins>
+<script>(AdProvider = window.AdProvider || []).push({"serve": {}});</script>
