@@ -1,1 +1,1 @@
-<a href='https://s.click.aliexpress.com/e/_c3DLBnJL?bz=300*250' target='_parent'><img width='725' height='90' src='https://ae-pic-a1.aliexpress-media.com/kf/S4a34277bcd0e42b889224cf3016d05d0o.png' /></a>
+document.write('<a href="https://s.click.aliexpress.com/e/_c2IUduwl?bz=300*250' target='_parent'><img width='300' height='250' src='https://ae-pic-a1.aliexpress-media.com/kf/S4a34277bcd0e42b889224cf3016d05d0o.png" /></a>');
